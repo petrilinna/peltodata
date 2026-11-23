@@ -12,6 +12,12 @@
     "municipality": "Kankaanpaa"
   },
   {
+    "lat": 61.05,
+    "lon": 23.19,
+    "stationName": "censis",
+    "municipality": ""
+  },
+  {
     "lat": 61.0,
     "lon": 22.83,
     "stationName": "Erlander",
@@ -22,6 +28,12 @@
     "lon": 23.6,
     "stationName": "FasadiAlavus",
     "municipality": "Alavus"
+  },
+  {
+    "lat": 60.49,
+    "lon": 22.95,
+    "stationName": "FIN_Halikko_Vaskio",
+    "municipality": ""
   },
   {
     "lat": 61.5,
@@ -72,10 +84,10 @@
     "municipality": "Reisjarvi"
   },
   {
-    "lat": 63.82,
-    "lon": 24.16,
-    "stationName": "hhiihoo",
-    "municipality": "Is near: Helsinki, Uusimaa"
+    "lat": 62.57,
+    "lon": 21.97,
+    "stationName": "HMKSry",
+    "municipality": "Teuva"
   },
   {
     "lat": 61.35,
@@ -94,6 +106,18 @@
     "lon": 25.69,
     "stationName": "Hoykala",
     "municipality": "Pukkila"
+  },
+  {
+    "lat": 60.59,
+    "lon": 22.3,
+    "stationName": "ISOVUORI",
+    "municipality": "Rusko"
+  },
+  {
+    "lat": 63.63,
+    "lon": 26.98,
+    "stationName": "jahonen",
+    "municipality": "Haajainen"
   },
   {
     "lat": 63.74,
@@ -282,12 +306,6 @@
     "municipality": "Loppi"
   },
   {
-    "lat": 60.94,
-    "lon": 22.17,
-    "stationName": "Lukkala",
-    "municipality": "Komoinen"
-  },
-  {
     "lat": 61.19,
     "lon": 23.04,
     "stationName": "Maatila_1017",
@@ -378,6 +396,12 @@
     "municipality": "Hirvaskangas"
   },
   {
+    "lat": 60.16,
+    "lon": 23.06,
+    "stationName": "pajakulla",
+    "municipality": "Heikkila"
+  },
+  {
     "lat": 64.77,
     "lon": 25.54,
     "stationName": "PaJun_base",
@@ -402,10 +426,10 @@
     "municipality": "Vesila"
   },
   {
-    "lat": 63.17,
-    "lon": 28.38,
-    "stationName": "Pitkala",
-    "municipality": "Is near: Helsinki, Uusimaa"
+    "lat": 62.9,
+    "lon": 27.42,
+    "stationName": "Pesakolo",
+    "municipality": ""
   },
   {
     "lat": 61.12,
@@ -426,6 +450,12 @@
     "municipality": "Punkalaidun"
   },
   {
+    "lat": 62.79,
+    "lon": 22.82,
+    "stationName": "SeAMK",
+    "municipality": "Seinajoki"
+  },
+  {
     "lat": 63.1,
     "lon": 23.0,
     "stationName": "Seed",
@@ -438,10 +468,10 @@
     "municipality": ""
   },
   {
-    "lat": 60.74,
-    "lon": 24.82,
-    "stationName": "Taipale_rmk",
-    "municipality": "Is near: Nurmijaervi, Uusimaa"
+    "lat": 61.47,
+    "lon": 21.9,
+    "stationName": "SuosmeriRTK",
+    "municipality": "Suosmeri"
   },
   {
     "lat": 66.35,
@@ -490,6 +520,12 @@
     "lon": 24.21,
     "stationName": "uuhia",
     "municipality": "Hattula"
+  },
+  {
+    "lat": 60.66,
+    "lon": 21.77,
+    "stationName": "Uusikartano",
+    "municipality": "Is near: Helsinki, Uusimaa"
   },
   {
     "lat": 61.26,
