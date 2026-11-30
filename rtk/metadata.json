@@ -1,8 +1,8 @@
 {
   "source": "RTK2go NTRIP sourcetable (FIN), weekly cached snapshot",
   "source_url": "http://rtk2go.com:2101/",
-  "snapshot_date": "2026-11-23T14:49:10Z",
+  "snapshot_date": "2026-11-30T15:38:27Z",
   "live": false,
-  "last_success_utc": "2026-11-23T14:49:10Z",
-  "station_count": 99
+  "last_success_utc": "2026-11-30T15:38:27Z",
+  "station_count": 96
 }

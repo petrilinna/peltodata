@@ -1,11 +1,5 @@
 [
   {
-    "lat": 63.36,
-    "lon": 23.36,
-    "stationName": "aamakinen",
-    "municipality": "Evijarvi"
-  },
-  {
     "lat": 61.85,
     "lon": 22.41,
     "stationName": "backbog",
@@ -384,12 +378,6 @@
     "municipality": "Niittykayla"
   },
   {
-    "lat": 61.12,
-    "lon": 22.37,
-    "stationName": "Ojaranta",
-    "municipality": "Sakyla"
-  },
-  {
     "lat": 62.52,
     "lon": 25.69,
     "stationName": "OrganicDairyFarmKari",
@@ -468,10 +456,10 @@
     "municipality": ""
   },
   {
-    "lat": 61.47,
-    "lon": 21.9,
-    "stationName": "SuosmeriRTK",
-    "municipality": "Suosmeri"
+    "lat": 60.76,
+    "lon": 23.53,
+    "stationName": "Simola2025",
+    "municipality": "Jokioinen"
   },
   {
     "lat": 66.35,
@@ -520,12 +508,6 @@
     "lon": 24.21,
     "stationName": "uuhia",
     "municipality": "Hattula"
-  },
-  {
-    "lat": 60.66,
-    "lon": 21.77,
-    "stationName": "Uusikartano",
-    "municipality": "Is near: Helsinki, Uusimaa"
   },
   {
     "lat": 61.26,
