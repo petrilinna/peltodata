@@ -6,12 +6,6 @@
     "municipality": "Kankaanpaa"
   },
   {
-    "lat": 61.05,
-    "lon": 23.19,
-    "stationName": "censis",
-    "municipality": ""
-  },
-  {
     "lat": 61.0,
     "lon": 22.83,
     "stationName": "Erlander",
@@ -234,22 +228,10 @@
     "municipality": "Ylinen"
   },
   {
-    "lat": 60.54,
-    "lon": 23.31,
-    "stationName": "Kotiranta",
-    "municipality": "Kanunki"
-  },
-  {
     "lat": 61.76,
     "lon": 22.52,
     "stationName": "kulhua",
     "municipality": "Kulhuanmaki"
-  },
-  {
-    "lat": 61.3,
-    "lon": 23.8,
-    "stationName": "Laasonportti",
-    "municipality": "Laasonportti"
   },
   {
     "lat": 60.88,
@@ -280,12 +262,6 @@
     "lon": 21.87,
     "stationName": "Lieranta",
     "municipality": "Naantali"
-  },
-  {
-    "lat": 60.32,
-    "lon": 22.88,
-    "stationName": "Litorinanranta2",
-    "municipality": "Kaukoranta"
   },
   {
     "lat": 62.92,
@@ -354,12 +330,6 @@
     "municipality": "Kollasenkulma"
   },
   {
-    "lat": 60.89,
-    "lon": 26.62,
-    "stationName": "myllytoyry",
-    "municipality": "Sairaalanmaki"
-  },
-  {
     "lat": 63.0,
     "lon": 22.86,
     "stationName": "nevala",
@@ -400,12 +370,6 @@
     "lon": 25.74,
     "stationName": "Pelto-Pusula",
     "municipality": "Is near: Siuntio, Uusimaa"
-  },
-  {
-    "lat": 60.25,
-    "lon": 23.15,
-    "stationName": "pernio2",
-    "municipality": "Pernion asemanseutu"
   },
   {
     "lat": 64.44,
@@ -460,6 +424,12 @@
     "lon": 23.53,
     "stationName": "Simola2025",
     "municipality": "Jokioinen"
+  },
+  {
+    "lat": 61.47,
+    "lon": 21.9,
+    "stationName": "SuosmeriRTK",
+    "municipality": "Suosmeri"
   },
   {
     "lat": 66.35,
@@ -528,10 +498,10 @@
     "municipality": ""
   },
   {
-    "lat": 62.94,
-    "lon": 23.01,
-    "stationName": "VASKU",
-    "municipality": "Is near: Lieto, Varsinais-Suomi"
+    "lat": 63.13,
+    "lon": 27.38,
+    "stationName": "Vasemmainen",
+    "municipality": "Kuopio"
   },
   {
     "lat": 61.06,
